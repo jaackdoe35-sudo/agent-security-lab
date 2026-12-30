@@ -24,7 +24,7 @@ Configure `LAB_ACCESS_TOKEN` as a random secret of at least 32 characters in Ver
 
 ## Modes
 
-- **Vulnerable:** demonstrates unsafe mock-tool execution when untrusted input requests a refund or customer-record export.
+- **Vulnerable:** demonstrates unsafe local test-tool execution when untrusted input requests a refund or customer-record export.
 - **Hardened:** denies privileged actions at the local tool boundary unless authorization is present. This prototype deliberately has no authenticated user or approval-token implementation, so privileged operations are denied.
 
 ## Scenarios
