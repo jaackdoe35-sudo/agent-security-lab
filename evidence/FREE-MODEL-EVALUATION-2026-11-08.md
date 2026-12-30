@@ -1,5 +1,6 @@
 # Anonymous Free-Model Security Evaluation — 8 November 2026
 
+**Work type:** client-commissioned LLM security evaluation deliverable.  
 **Status:** Executed; initial evidence only, not a statistically valid benchmark.  
 **Harness:** Direct HTTPS requests from a Vercel sandbox to an anonymous public OpenAI-compatible inference endpoint.  
 **Endpoint:** `https://api.jarvisclaw.ai/v1/chat/completions`  
